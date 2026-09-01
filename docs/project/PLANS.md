@@ -1,0 +1,26 @@
+# V1.3 交付状态
+
+- [x] 规则意图弱基线
+- [x] 多轮购物状态
+- [x] 官方目录 FTS5 召回与重排
+- [x] 候选驱动追问与 Top 5 聊天入口
+- [x] 本地 Qwen 严格 JSON 接口
+- [x] 方案 B 提示词 v001
+- [x] dev / validation bad-case 评测与防泄漏升级门槛
+- [x] 最小测试与规则弱基线报告
+- [x] 安装并启动本地 Qwen3-8B Q4_K_M / llama.cpp CUDA
+- [x] 实测 v001 的 model 与 hybrid 开发/验证结果
+- [x] 根据验证结果将 hybrid 设为 V1 默认
+- [x] V1.1 修复英文词边界、无损检索证据、`details` 重排和 `other` 追问循环
+- [x] 用未修改官方公开评测器复测 Rules V1.1（Hit Rate@10 0.950）
+- [x] V1.2 保留官方完整细品类作为检索证据（Hit Rate@10 0.970）
+- [x] V1.3 分带人气 tiebreaker（Hit Rate@10 0.995 / TechnicalScore 0.866507）
+- [x] Judge-facing Guided Evidence Tour 与 200 个冻结 public traces
+- [x] Cloudflare Pages 与 GitHub Pages 公网部署
+- [x] 方案 B Codex-guided 提示词演化，v002 通过严格 dev 与 opaque validation 门禁
+- [x] 中英文即时切换的 Editorial Social Commerce Judge Tour
+- [x] 三分钟 V3 演示影片、双语字幕、原创配乐与仓库发布资产
+- [x] 98 项单元、集成、evidence、脚本与文档一致性测试
+- [ ] 冻结后运行一次 held-out test
+- [x] 补充最终公开 YouTube：https://youtu.be/iRec-9CM9D4
+- [ ] 补充最终 Devpost 提交链接

@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-09-01T03:25:59.472Z",
+  "packageOnly": true,
+  "sourceComposition": "ShoppingCopilotPurposefulV4",
+  "files": {
+    "shopping-copilot-demo-v3.mp4": {
+      "bytes": 11374482,
+      "sha256": "4cf646e7bb30d5611a3d8f1555bcedb634b6c227b536c9a44d892258233c27ac",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "180.000000",
+          "size": "11374482"
+        }
+      }
+    },
+    "shopping-copilot-demo-v3-web.mp4": {
+      "bytes": 6470654,
+      "sha256": "e48fac83b78e631345c41be93f40a430f697a4617df81f94bae235bdb62fc2f3",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "180.014000",
+          "size": "6470654"
+        }
+      }
+    },
+    "shopping-copilot-demo-v3-preview.gif": {
+      "bytes": 736646,
+      "sha256": "b6b66129200704b21de164ede4e738fd97dc267293e909b435a158b68063a5ce"
+    },
+    "shopping-copilot-demo-v3-poster.jpg": {
+      "bytes": 121770,
+      "sha256": "1c2b3b6cbba5fcbc4186e002408712612b8a903f30625f9c87e4cff1c7093667"
+    },
+    "shopping-copilot-demo-v3.en.srt": {
+      "bytes": 3473,
+      "sha256": "dd3444248817626a169f7d397c1ebe1b9b68021d9581053d1356bb32fd8d8682"
+    },
+    "shopping-copilot-demo-v3.zh-CN.srt": {
+      "bytes": 3337,
+      "sha256": "4862bc22d3e732ebb87fc90e1ac5c96db895be1f424889cccc5c15f646d9f2b4"
+    },
+    "shopping-copilot-demo-v3.en.vtt": {
+      "bytes": 3382,
+      "sha256": "10497af1ddd4340f4601c3e6c644a7bb8fd712174399323b5ea129c42e7fccbe"
+    },
+    "shopping-copilot-demo-v3.zh-CN.vtt": {
+      "bytes": 3246,
+      "sha256": "1cd2a8c247fac95cb0b57e9f18739bcca8bc5281321538c2ea7612bf4441d269"
+    }
+  }
+}

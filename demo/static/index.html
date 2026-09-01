@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TikTok Shop · Shopping Copilot</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="dot"></span> TikTok Shop <span style="color:var(--muted);font-weight:400">·</span> Shopping Copilot</div>
+  <div class="sub">TechJam 2026 · Product Scenario 4 · content-to-commerce engine · 50k catalog</div>
+  <a class="reset" href="/ads" target="_blank" style="text-decoration:none;margin-left:auto">Ad Console</a>
+  <a class="reset" href="/dashboard" target="_blank" style="text-decoration:none">Dashboard</a>
+  <button id="resetBtn" class="reset" style="margin-left:0">New session</button>
+</header>
+<main class="grid">
+  <section class="chat card">
+    <div class="card-title">Conversation</div>
+    <div id="howtoBanner" class="howto-banner">
+      <span class="howto-icon">💡</span>
+      <span class="howto-text"><b>How to try:</b> Chat like you're on TikTok Shop — describe what you saw or want. Watch the Copilot extract your intent (right panel) and surface picks. <b>Sponsored</b> picks are clearly labelled.</span>
+      <button class="howto-dismiss" onclick="this.parentElement.classList.add('hidden')" title="Dismiss">✕</button>
+    </div>
+    <div id="messages" class="messages"></div>
+    <form id="composer" class="composer">
+      <input id="input" autocomplete="off" placeholder="e.g. I'm looking for running shoes, must be breathable" />
+      <button type="submit">Send</button>
+    </form>
+    <div class="samples">
+      <span>Try:</span>
+      <button data-s="Saw a creator wearing an oversized hoodie, want something similar">🔥 种草</button>
+      <button data-s="Need breathable running shoes, budget under $80">🛒 buying</button>
+      <button data-s="Just browsing for a winter jacket">👀 browsing</button>
+    </div>
+    <div class="samples">
+      <button data-s="Actually forget cotton — I want something waterproof">🔄 override</button>
+      <button data-s="Any discount codes?">🏷️ boundary</button>
+      <button data-s="I don't know, just recommend me something">🤷 fallback</button>
+    </div>
+  </section>
+
+  <section class="state card">
+    <div class="card-title">How the Copilot understands you <span class="live">live</span></div>
+    <div class="strategy">
+      <div class="pill" id="pillIntent">intent —</div>
+      <div class="pill" id="pillStrategy">strategy —</div>
+      <div class="pill" id="pillTurn">turn 0/10</div>
+      <div class="pill" id="pillPool">candidates —</div>
+    </div>
+    <div class="slots">
+      <div class="slotgroup hard"><h4>Hard constraints</h4><div id="hard" class="chips"></div></div>
+      <div class="slotgroup soft"><h4>Soft preferences</h4><div id="soft" class="chips"></div></div>
+      <div class="slotgroup neg"><h4>Negative constraints</h4><div id="neg" class="chips"></div></div>
+      <div class="slotgroup cat"><h4>Category</h4><div id="cat" class="chips"></div></div>
+    </div>
+    <div class="recs-title">Top recommendations</div>
+    <ol id="recs" class="recs"></ol>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
